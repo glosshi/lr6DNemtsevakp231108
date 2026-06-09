@@ -34,5 +34,4 @@ deploymentTarget = "cloudrun"
 
 # БЛОК 6: ИНСТРУМЕНТОВ РАЗРАБОТКИ
 [agent]
-# Включение режима эксперта для ИИ-помощника Replit (Agent)
 expertMode = true
